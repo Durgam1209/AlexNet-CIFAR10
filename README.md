@@ -94,10 +94,11 @@ with full-dataset benchmark results.
 
 ## Full CIFAR-10 CUDA run
 
-The following results came from a 20-epoch CUDA run with seed `42`, batch size
-`128`, Adam at learning rate `0.001`, the full 45,000/5,000 train/validation
-split, and all 10,000 test images. Checkpoints were selected by lowest
-validation loss.
+The model and training code were developed locally. This full-dataset
+experiment was then trained in Google Colab using its CUDA GPU runtime; the
+results below came from 20 epochs with seed `42`, batch size `128`, Adam at
+learning rate `0.001`, the full 45,000/5,000 train/validation split, and all
+10,000 test images. Checkpoints were selected by lowest validation loss.
 
 | Model | Parameters | Best epoch | Test loss | Test accuracy | Macro F1 |
 |---|---:|---:|---:|---:|---:|
