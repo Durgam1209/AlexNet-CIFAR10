@@ -1,0 +1,194 @@
+{
+  "dataset": "CIFAR-10",
+  "train_examples": 5000,
+  "validation_examples": 5000,
+  "test_examples": 1000,
+  "class_names": [
+    "airplane",
+    "automobile",
+    "bird",
+    "cat",
+    "deer",
+    "dog",
+    "frog",
+    "horse",
+    "ship",
+    "truck"
+  ],
+  "seed": 42,
+  "epochs": 3,
+  "batch_size": 64,
+  "train_limit": 5000,
+  "test_limit": 1000,
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "device": "cpu",
+  "models": {
+    "AlexNet": {
+      "parameters": 666538,
+      "best_epoch": 3,
+      "best_validation_loss": 1.7062518995285034,
+      "test_loss": 1.6578412380218506,
+      "test_accuracy": 0.4,
+      "classification_report": {
+        "airplane": {
+          "precision": 0.38,
+          "recall": 0.4418604651162791,
+          "f1-score": 0.40860215053763443,
+          "support": 86.0
+        },
+        "automobile": {
+          "precision": 0.5925925925925926,
+          "recall": 0.45714285714285713,
+          "f1-score": 0.5161290322580645,
+          "support": 105.0
+        },
+        "bird": {
+          "precision": 0.32,
+          "recall": 0.08421052631578947,
+          "f1-score": 0.13333333333333333,
+          "support": 95.0
+        },
+        "cat": {
+          "precision": 0.3333333333333333,
+          "recall": 0.01818181818181818,
+          "f1-score": 0.034482758620689655,
+          "support": 110.0
+        },
+        "deer": {
+          "precision": 0.36065573770491804,
+          "recall": 0.21359223300970873,
+          "f1-score": 0.2682926829268293,
+          "support": 103.0
+        },
+        "dog": {
+          "precision": 0.37209302325581395,
+          "recall": 0.1951219512195122,
+          "f1-score": 0.256,
+          "support": 82.0
+        },
+        "frog": {
+          "precision": 0.3220338983050847,
+          "recall": 0.7916666666666666,
+          "f1-score": 0.4578313253012048,
+          "support": 96.0
+        },
+        "horse": {
+          "precision": 0.3561643835616438,
+          "recall": 0.49523809523809526,
+          "f1-score": 0.41434262948207173,
+          "support": 105.0
+        },
+        "ship": {
+          "precision": 0.5307692307692308,
+          "recall": 0.6106194690265486,
+          "f1-score": 0.5679012345679012,
+          "support": 113.0
+        },
+        "truck": {
+          "precision": 0.4011627906976744,
+          "recall": 0.6571428571428571,
+          "f1-score": 0.4981949458483754,
+          "support": 105.0
+        },
+        "accuracy": 0.4,
+        "macro avg": {
+          "precision": 0.3968804990220291,
+          "recall": 0.39647769390601323,
+          "f1-score": 0.3555110092876104,
+          "support": 1000.0
+        },
+        "weighted avg": {
+          "precision": 0.4000395883909118,
+          "recall": 0.4,
+          "f1-score": 0.3583603419345247,
+          "support": 1000.0
+        }
+      },
+      "checkpoint": "C:\\Users\\kavya\\projects\\ml-dl\\DL\\Modern-CNN-Arch\\AlexNet\\outputs\\benchmark\\checkpoints\\alexnet.pth"
+    },
+    "Small CNN": {
+      "parameters": 24346,
+      "best_epoch": 3,
+      "best_validation_loss": 1.6309106113433838,
+      "test_loss": 1.613861611366272,
+      "test_accuracy": 0.413,
+      "classification_report": {
+        "airplane": {
+          "precision": 0.31313131313131315,
+          "recall": 0.36046511627906974,
+          "f1-score": 0.33513513513513515,
+          "support": 86.0
+        },
+        "automobile": {
+          "precision": 0.6833333333333333,
+          "recall": 0.3904761904761905,
+          "f1-score": 0.49696969696969695,
+          "support": 105.0
+        },
+        "bird": {
+          "precision": 0.30327868852459017,
+          "recall": 0.3894736842105263,
+          "f1-score": 0.34101382488479265,
+          "support": 95.0
+        },
+        "cat": {
+          "precision": 0.2608695652173913,
+          "recall": 0.05454545454545454,
+          "f1-score": 0.09022556390977443,
+          "support": 110.0
+        },
+        "deer": {
+          "precision": 0.5,
+          "recall": 0.1553398058252427,
+          "f1-score": 0.23703703703703705,
+          "support": 103.0
+        },
+        "dog": {
+          "precision": 0.2722222222222222,
+          "recall": 0.5975609756097561,
+          "f1-score": 0.37404580152671757,
+          "support": 82.0
+        },
+        "frog": {
+          "precision": 0.35185185185185186,
+          "recall": 0.7916666666666666,
+          "f1-score": 0.48717948717948717,
+          "support": 96.0
+        },
+        "horse": {
+          "precision": 0.5185185185185185,
+          "recall": 0.4,
+          "f1-score": 0.45161290322580644,
+          "support": 105.0
+        },
+        "ship": {
+          "precision": 0.6413043478260869,
+          "recall": 0.5221238938053098,
+          "f1-score": 0.5756097560975609,
+          "support": 113.0
+        },
+        "truck": {
+          "precision": 0.5894736842105263,
+          "recall": 0.5333333333333333,
+          "f1-score": 0.56,
+          "support": 105.0
+        },
+        "accuracy": 0.413,
+        "macro avg": {
+          "precision": 0.4433983524835834,
+          "recall": 0.419498512075155,
+          "f1-score": 0.39488292059660085,
+          "support": 1000.0
+        },
+        "weighted avg": {
+          "precision": 0.4525929931039395,
+          "recall": 0.413,
+          "f1-score": 0.3964436237845408,
+          "support": 1000.0
+        }
+      },
+      "checkpoint": "C:\\Users\\kavya\\projects\\ml-dl\\DL\\Modern-CNN-Arch\\AlexNet\\outputs\\benchmark\\checkpoints\\small_cnn.pth"
+    }
+  }
+}
